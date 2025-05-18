@@ -58,6 +58,7 @@ venv/ # Exclude our virtual environment
 ENV/
 env.bak/
 venv.bak/
+venv/
 
 # IDE / Editor specific files
 .vscode/*
