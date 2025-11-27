@@ -1,0 +1,152 @@
+[MASTER]
+# Pylint Configuration for Serial Sentinel MCP
+# Per GEMINI.md §6.1 - Static Analysis (Minimum Score: 9.0/10)
+
+# Use multiple processes to speed up Pylint
+jobs=4
+
+# Pickle collected data for later comparisons
+persistent=yes
+
+# List of plugins (as comma separated values of python modules names)
+load-plugins=
+
+# Python code to execute, usually for sys.path manipulation
+init-hook='import sys; sys.path.append(".")'
+
+[MESSAGES CONTROL]
+# Disable specific messages that conflict with Black or are overly strict
+disable=
+    C0114,  # missing-module-docstring (TEMPORARY - Phase 1 only)
+    C0115,  # missing-class-docstring (TEMPORARY - Phase 1 only)
+    C0116,  # missing-function-docstring (TEMPORARY - Phase 1 only)
+    R0903,  # too-few-public-methods (OK for dataclasses/protocols)
+    R0913,  # too-many-arguments (OK for dependency injection)
+    W0212,  # protected-access (OK for testing)
+    C0103,  # invalid-name (handled by naming conventions)
+    R1705,  # no-else-return (Black handles this)
+    R1720,  # no-else-raise (Black handles this)
+    W0511,  # fixme/todo (tracked in GitHub Issues)
+
+# Enable the message, report, category or checker with the given id(s)
+enable=
+    useless-suppression,
+    use-symbolic-message-instead
+
+# Confidence levels (HIGH for production code)
+confidence=HIGH
+
+[REPORTS]
+# Output format
+output-format=colorized
+
+# Reports
+reports=yes
+score=yes
+
+[BASIC]
+# Good variable names (exceptions to naming conventions)
+good-names=i,j,k,ex,_,x,y,df,ax,fig
+
+# Naming Conventions (PEP 8)
+# Regular expressions
+argument-naming-style=snake_case
+attr-naming-style=snake_case
+class-attribute-naming-style=any
+class-naming-style=PascalCase
+const-naming-style=UPPER_CASE
+function-naming-style=snake_case
+method-naming-style=snake_case
+module-naming-style=snake_case
+variable-naming-style=snake_case
+
+# Minimum line length for functions/classes
+no-docstring-rgx=^_
+
+[FORMAT]
+# Maximum number of characters on a single line (Black uses 88)
+max-line-length=88
+
+# Maximum number of lines in a module
+max-module-lines=1000
+
+# Number of spaces of indent required
+indent-string='    '
+
+# Expected format of line ending
+expected-line-ending-format=LF
+
+[DESIGN]
+# Maximum number of arguments for function / method
+max-args=8  # Increased for dependency injection
+
+# Maximum number of attributes for a class
+max-attributes=12  # Reasonable for GUI classes
+
+# Minimum number of public methods for a class
+min-public-methods=1
+
+# Maximum number of public methods for a class
+max-public-methods=25
+
+# Maximum number of return / yield for function / method body
+max-returns=6
+
+# Maximum number of branch for function / method body
+max-branches=12
+
+# Maximum number of statements in function / method body
+max-statements=50
+
+# Maximum number of parents for a class
+max-parents=7
+
+# Maximum number of local variables for function / method body
+max-locals=15
+
+# Maximum number of boolean expressions in an if statement
+max-bool-expr=5
+
+[SIMILARITIES]
+# Minimum lines number of a similarity
+min-similarity-lines=4
+
+# Ignore comments when computing similarities
+ignore-comments=yes
+
+# Ignore docstrings when computing similarities
+ignore-docstrings=yes
+
+# Ignore imports when computing similarities
+ignore-imports=yes
+
+[TYPECHECK]
+# List of class names for which member attributes should not be checked
+ignored-classes=SQLObject,optparse.Values,thread._local,_thread._local
+
+# List of module names for which member attributes should not be checked
+ignored-modules=
+
+# Tells whether to warn about missing members when the owner of the attribute is inferred to be None
+ignore-none=yes
+
+[IMPORTS]
+# Deprecated modules which should not be used
+deprecated-modules=optparse,tkinter.tix
+
+# Allow wildcard imports from modules that define __all__
+allow-wildcard-with-all=no
+
+[CLASSES]
+# List of valid names for the first argument in a class method
+valid-classmethod-first-arg=cls
+
+# List of valid names for the first argument in a metaclass class method
+valid-metaclass-classmethod-first-arg=mcs
+
+# List of member names, which should be excluded from the protected access warning
+exclude-protected=_asdict,_fields,_replace,_source,_make
+
+[EXCEPTIONS]
+# Exceptions that will emit a warning when caught
+overgeneral-exceptions=BaseException,Exception

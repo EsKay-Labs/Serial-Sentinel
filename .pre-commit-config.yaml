@@ -1,0 +1,96 @@
+# Pre-commit Configuration for Serial Sentinel MCP
+# Per GEMINI.md §6.2 - Pre-Commit Hooks
+
+repos:
+  # General file checks
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.5.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-added-large-files
+        args: ["--maxkb=1000"]
+      - id: check-case-conflict
+      - id: check-merge-conflict
+      - id: check-toml
+      - id: detect-private-key
+      - id: mixed-line-ending
+        args: ["--fix=lf"]
+
+  # Python formatting with Black
+  - repo: https://github.com/psf/black
+    rev: 23.12.0
+    hooks:
+      - id: black
+        language_version: python3.10
+        args: ["--line-length=88"]
+
+  # Import sorting with isort
+  - repo: https://github.com/PyCQA/isort
+    rev: 5.13.0
+    hooks:
+      - id: isort
+        args: ["--profile=black", "--line-length=88"]
+
+  # Linting with Flake8
+  - repo: https://github.com/PyCQA/flake8
+    rev: 6.1.0
+    hooks:
+      - id: flake8
+        args: [
+            "--max-line-length=88",
+            "--extend-ignore=E203,E501,W503", # Black compatibility
+            "--max-complexity=10",
+          ]
+
+  # Type checking with MyPy
+  - repo: https://github.com/pre-commit/mirrors-mypy
+    rev: v1.7.1
+    hooks:
+      - id: mypy
+        args: ["--config-file=mypy.ini", "--strict"]
+        additional_dependencies: ["types-requests", "pydantic"]
+        exclude: "^tests/" # Skip tests for now (Phase 1)
+
+  # Security scanning with Bandit
+  - repo: https://github.com/PyCQA/bandit
+    rev: 1.7.5
+    hooks:
+      - id: bandit
+        args: ["-r", "SerialSentinel_GUI/", "-ll", "--skip", "B101"]
+        # -ll: LOW severity, LOW confidence
+        # Skip B101: assert_used (OK in tests)
+
+  # Markdown linting
+  - repo: https://github.com/igorshubovych/markdownlint-cli
+    rev: v0.38.0
+    hooks:
+      - id: markdownlint
+        args: ["--fix"]
+
+# Configuration
+default_language_version:
+  python: python3.10
+
+# Exclude patterns
+exclude: |
+  (?x)^(
+    venv/.*|
+    \.venv/.*|
+    \.git/.*|
+    \.mypy_cache/.*|
+    __pycache__/.*|
+    \.pytest_cache/.*|
+    htmlcov/.*|
+    dist/.*|
+    build/.*|
+    \.egg-info/.*|
+    node_modules/.*
+  )$
+
+# Fail fast
+fail_fast: false
+
+# Minimum pre-commit version
+minimum_pre_commit_version: "3.5.0"
