@@ -5,9 +5,13 @@
 Manages the plotting area for the SerialSentinel application.
 
 This module handles the creation, updating, and styling of the
-Matplotlib plot embedded in the customtkinter UI.
+Matplotlib plot embedded in the customtkinter UI. It uses TypedDicts
+to define the expected structure of configuration dictionaries.
 """
+from __future__ import annotations
 
+from typing import Callable, Optional, TypedDict, Any, Deque
+from collections import deque, OrderedDict
 import customtkinter as ctk
 
 # No longer attempting to import get_value_from_theme
@@ -16,59 +20,81 @@ import matplotlib
 matplotlib.use("TkAgg")
 from matplotlib.figure import Figure
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolbar2Tk
+from matplotlib.axes import Axes
 import numpy as np
-from collections import deque, OrderedDict
+
+
+# --- Type Definitions ---
+
+class AppThemeMethods(TypedDict, total=False):
+    """Expected structure for app_theme_methods dictionary."""
+    logger_callback: Callable[[str], None]
+    # Other theme methods can be added here if used
+
+class PlotDataRefs(TypedDict):
+    """Expected structure for plot_data_refs dictionary."""
+    plot_time: Deque[float]
+    plot_data_series: OrderedDict[str, Deque[float]]
+
+class PlotConfig(TypedDict, total=False):
+    """Expected structure for plot_config dictionary."""
+    plot_colors: list[str]
+    debug_plotting: bool
+
 
 
 class PlotManager:
-    """
-    Manages all aspects of the Matplotlib plot embedded in the UI.
+    """Manages all aspects of the Matplotlib plot embedded in the UI.
+    
+    Attributes:
+        master_frame: The parent frame for the plot
+        app_theme_methods: Dictionary of theme helper methods
+        plot_data_refs: References to shared data structures
+        plot_colors: List of hex color codes for plotting
+        fig: Matplotlib Figure instance
+        ax: Matplotlib Axes instance
+        canvas: FigureCanvasTkAgg instance
+        toolbar: NavigationToolbar2Tk instance
     """
 
     def __init__(
         self,
         master_frame: ctk.CTkFrame,
-        app_theme_methods: dict,
-        plot_data_refs: dict,
-        plot_config: dict,
-    ):
-        """
-        Initializes the PlotManager.
+        app_theme_methods: AppThemeMethods,
+        plot_data_refs: PlotDataRefs,
+        plot_config: PlotConfig,
+    ) -> None:
+        """Initialize the PlotManager.
 
         Args:
-            master_frame (ctk.CTkFrame): The customtkinter frame where the plot will be embedded.
-            app_theme_methods (dict): Dictionary containing app's theme helper methods.
-                                      Expected keys: 'get_theme_color', 'get_ctk_theme_value' (or similar).
-                                      Example: {'_apply_appearance_mode': app._apply_appearance_mode}
-            plot_data_refs (dict): Dictionary containing references to the plot data deques from the main app.
-                                   Expected keys: 'plot_time', 'plot_data_series'.
-            plot_config (dict): Dictionary containing plot configuration.
-                                Expected keys: 'plot_colors', 'debug_plotting'.
+            master_frame: The customtkinter frame where the plot will be embedded.
+            app_theme_methods: Dictionary containing app's theme helper methods.
+            plot_data_refs: Dictionary containing references to the plot data deques.
+            plot_config: Dictionary containing plot configuration.
         """
-        self.master_frame = master_frame
-        self.app_theme_methods = app_theme_methods
-        self.plot_data_refs = (
-            plot_data_refs  # {'plot_time': deque, 'plot_data_series': OrderedDict}
-        )
-        self.plot_colors = plot_config.get(
+        self.master_frame: ctk.CTkFrame = master_frame
+        self.app_theme_methods: AppThemeMethods = app_theme_methods
+        self.plot_data_refs: PlotDataRefs = plot_data_refs
+        
+        self.plot_colors: list[str] = plot_config.get(
             "plot_colors", ["#1f77b4", "#ff7f0e", "#2ca02c"]
         )  # Default colors
-        self._debug_plotting = plot_config.get("debug_plotting", False)
+        self._debug_plotting: bool = plot_config.get("debug_plotting", False)
 
-        self._log = app_theme_methods.get(
+        self._log: Callable[[str], None] = app_theme_methods.get(
             "logger_callback", lambda msg: print(f"PlotManager: {msg}")
         )
 
         # Matplotlib Figure and Canvas
-        self.fig = Figure(figsize=(5, 3), dpi=100)
-        self.ax = self.fig.add_subplot(111)
+        self.fig: Figure = Figure(figsize=(5, 3), dpi=100)
+        self.ax: Axes = self.fig.add_subplot(111)
 
-        self.canvas = FigureCanvasTkAgg(self.fig, master=self.master_frame)
-        self.canvas_widget = self.canvas.get_tk_widget()
+        self.canvas: FigureCanvasTkAgg = FigureCanvasTkAgg(self.fig, master=self.master_frame)
+        self.canvas_widget: Any = self.canvas.get_tk_widget()
         self.canvas_widget.pack(side=ctk.TOP, fill=ctk.BOTH, expand=True)
 
         # Navigation Toolbar
-        self.toolbar = NavigationToolbar2Tk(
+        self.toolbar: NavigationToolbar2Tk = NavigationToolbar2Tk(
             self.canvas, self.master_frame, pack_toolbar=False
         )
         # Manually pack toolbar to control its appearance or order if needed
@@ -81,18 +107,18 @@ class PlotManager:
     # Removed _resolve_theme_color_value and _get_theme_color_direct
     # as we will use hardcoded fallbacks similar to the original script's effective behavior.
 
-    def _setup_initial_plot_style(self):
-        """Sets up the initial plot styling (grid, labels)."""
+    def _setup_initial_plot_style(self) -> None:
+        """Set up the initial plot styling (grid, labels)."""
         self.ax.grid(True, linestyle="--", alpha=0.7)
         self.ax.set_xlabel("Sample")
         self.ax.set_ylabel("Value")
         self.fig.tight_layout()
 
-    def update_theme_colors(self):
-        """
-        Updates plot colors using hardcoded defaults, varying by light/dark mode.
-        This replicates the effective behavior of the original script due to its
-        theme resolution fallback.
+    def update_theme_colors(self) -> None:
+        """Update plot colors using hardcoded defaults based on appearance mode.
+        
+        Replicates the effective behavior of the original script by checking
+        customtkinter's appearance mode and applying appropriate colors.
         """
         if ctk.get_appearance_mode() == "Dark":
             plot_bg_color = "#2B2B2B"  # Standard dark background
@@ -124,8 +150,8 @@ class PlotManager:
 
         self.canvas.draw_idle()
 
-    def update_plot_display(self):
-        """Updates the Matplotlib plot with current data from referenced deques."""
+    def update_plot_display(self) -> None:
+        """Update the Matplotlib plot with current data from referenced deques."""
         if self._debug_plotting:
             self._log("PlotManager: update_plot_display called.")
 
@@ -182,8 +208,8 @@ class PlotManager:
         self.fig.tight_layout()
         self.canvas.draw_idle()
 
-    def clear_plot_display_data(self):
-        """Clears the plot display. Data itself is managed by app.py."""
+    def clear_plot_display_data(self) -> None:
+        """Clear the plot display. Data itself is managed by app.py."""
         if self._debug_plotting:
             self._log("PlotManager: Clearing plot display.")
         self.ax.clear()
@@ -192,12 +218,12 @@ class PlotManager:
         self.fig.tight_layout()
         self.canvas.draw_idle()
 
-    def get_toolbar(self):
-        """Returns the Matplotlib navigation toolbar instance."""
+    def get_toolbar(self) -> NavigationToolbar2Tk:
+        """Return the Matplotlib navigation toolbar instance."""
         return self.toolbar
 
-    def get_canvas_widget(self):
-        """Returns the Tkinter canvas widget for the plot."""
+    def get_canvas_widget(self) -> Any:
+        """Return the Tkinter canvas widget for the plot."""
         return self.canvas_widget
 
 
