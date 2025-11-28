@@ -4,16 +4,22 @@
 """
 Configuration constants for the SerialSentinel application.
 """
+from __future__ import annotations
+from typing import Dict, List, Tuple, TypeAlias
+
+# --- Type Definitions ---
+ColorPair: TypeAlias = Tuple[str, str]  # (Light Mode Color, Dark Mode Color)
+Palette: TypeAlias = Dict[str, ColorPair]
 
 # --- Performance & Debugging Constants ---
-MAX_DATA_POINTS = 1000
-PLOT_UPDATE_INTERVAL_MS = 250
-TEXT_UPDATE_BATCH_SIZE = 10
-DEBUG_HIGHLIGHTING = False
-DEBUG_PLOTTING = False
+MAX_DATA_POINTS: int = 1000
+PLOT_UPDATE_INTERVAL_MS: int = 250
+TEXT_UPDATE_BATCH_SIZE: int = 10
+DEBUG_HIGHLIGHTING: bool = False
+DEBUG_PLOTTING: bool = False
 
 # --- Font Options ---
-DESIRED_FONTS = [
+DESIRED_FONTS: List[str] = [
     "Consolas",
     "Courier New",
     "Fira Code",
@@ -26,10 +32,10 @@ DESIRED_FONTS = [
     "Verdana",
     "Tahoma",
 ]
-DEFAULT_FONT_SIZE = 13
+DEFAULT_FONT_SIZE: int = 13
 
 # --- Baud Rate Options ---
-COMMON_BAUD_RATES = [
+COMMON_BAUD_RATES: List[str] = [
     "9600",
     "19200",
     "38400",
@@ -39,10 +45,10 @@ COMMON_BAUD_RATES = [
     "460800",
     "921600",
 ]
-DEFAULT_BAUD_RATE = "115200"
+DEFAULT_BAUD_RATE: str = "115200"
 
 # --- Color Palettes ---
-COLOR_PALETTES = {
+COLOR_PALETTES: Dict[str, Palette] = {
     "Default (Auto)": {
         "normal": ("#1F1F1F", "#DCE4EE"),
         "label": ("#555555", "#AAAAAA"),
@@ -101,8 +107,8 @@ COLOR_PALETTES = {
         "timestamp": ("#1F1F1F", "#DCE4EE"),
     },
 }
-DEFAULT_PALETTE = "Default (Auto)"
-ALL_HIGHLIGHT_TAGS = [
+DEFAULT_PALETTE: str = "Default (Auto)"
+ALL_HIGHLIGHT_TAGS: List[str] = [
     "normal",
     "label",
     "number",
