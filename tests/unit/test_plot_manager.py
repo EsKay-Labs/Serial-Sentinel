@@ -134,3 +134,31 @@ def test_clear_plot_display_data(plot_manager, mock_dependencies):
     
     mock_dependencies["ax"].clear.assert_called()
     mock_dependencies["canvas"].draw_idle.assert_called()
+
+
+def test_get_toolbar(plot_manager, mock_dependencies):
+    """Test getting the toolbar instance."""
+    toolbar = plot_manager.get_toolbar()
+    assert toolbar is not None
+
+
+def test_get_canvas_widget(plot_manager, mock_dependencies):
+    """Test getting the canvas widget."""
+    canvas = plot_manager.get_canvas_widget()
+    # Verify it calls the underlying tk canvas
+    mock_dependencies["canvas"].get_tk_widget.assert_called()
+
+
+def test_update_plot_display_multiple_series(plot_manager, mock_dependencies):
+    """Test updating plot with multiple data series."""
+    plot_manager.plot_data_refs["plot_data_series"] = OrderedDict([
+        ("Series1", deque([10, 20, 30])),
+        ("Series2", deque([5, 15, 25])),
+    ])
+    
+    mock_dependencies["ax"].plot.reset_mock()
+    plot_manager.update_plot_display()
+    
+    # Should plot each series
+    assert mock_dependencies["ax"].plot.call_count >= 2
+

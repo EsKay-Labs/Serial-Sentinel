@@ -150,3 +150,97 @@ def test_send_data_exception(serial_manager, mock_serial_port):
 
     assert result is False
     serial_manager._log.assert_called_with("Error sending data: Write failed")
+
+
+def test_pause_reading_when_connected(serial_manager, mock_serial_port):
+    """Test pausing reading while connected."""
+    serial_manager.serial_port = mock_serial_port
+    serial_manager.is_connected = True
+    mock_thread = MagicMock()
+    mock_thread.is_alive.return_value = True
+    serial_manager.reading_thread = mock_thread
+
+    serial_manager.pause_reading()
+
+    assert serial_manager.stop_thread_flag.is_set()
+    serial_manager._log.assert_called_with("Pausing serial reading.")
+
+
+def test_pause_reading_not_connected(serial_manager):
+    """Test pause_reading when not connected."""
+    serial_manager.is_connected = False
+
+    serial_manager.pause_reading()
+
+    serial_manager._log.assert_called_with(
+        "Cannot pause: Not connected or reading thread not active."
+    )
+
+
+def test_resume_reading_success(serial_manager, mock_serial_port):
+    """Test resuming reading after pause."""
+    serial_manager.serial_port = mock_serial_port
+    serial_manager.is_connected = True
+    mock_serial_port.is_open = True
+    serial_manager.reading_thread = None  # Thread was stopped
+
+    with patch.object(serial_manager, "_start_read_thread", return_value=True) as mock_start:
+        result = serial_manager.resume_reading()
+
+    assert result is True
+    mock_start.assert_called_once()
+
+
+def test_resume_reading_not_connected(serial_manager):
+    """Test resume_reading when not connected."""
+    serial_manager.is_connected = False
+
+    result = serial_manager.resume_reading()
+
+    assert result is False
+    serial_manager._log.assert_called_with("Cannot resume: Not connected.")
+
+
+def test_default_logger():
+    """Test the default logger implementation."""
+    manager = SerialManager()
+    # Should not raise an exception
+    manager._default_logger("Test message")
+    assert True  # If we got here, it worked
+
+
+def test_default_data_processor():
+    """Test the default data processor implementation."""
+    manager = SerialManager()
+    # Should not raise an exception
+    manager._default_data_processor("Test data")
+    assert True  # If we got here, it worked
+
+
+def test_connect_already_connected(serial_manager, mock_serial_port):
+    """Test connect when already connected."""
+    serial_manager.is_connected = True
+    serial_manager.serial_port = mock_serial_port
+
+    result = serial_manager.connect("COM4", "9600")
+
+    assert result is False
+    serial_manager._log.assert_called_with("Already connected. Please disconnect first.")
+
+
+def test_connect_no_valid_port(serial_manager):
+    """Test connect with 'No ports found' placeholder."""
+    result = serial_manager.connect("No ports found", "115200")
+
+    assert result is False
+    serial_manager._log.assert_called_with("Error: No valid serial port selected.")
+
+
+def test_disconnect_not_connected(serial_manager):
+    """Test disconnect when not connected."""
+    serial_manager.is_connected = False
+
+    serial_manager.disconnect()
+
+    serial_manager._log.assert_called_with("Not connected.")
+
