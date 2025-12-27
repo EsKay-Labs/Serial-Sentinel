@@ -9,12 +9,20 @@ Per GEMINI.md §7.2 - Test Structure
 from __future__ import annotations
 
 import pytest
+import sys
 from pathlib import Path
 from typing import Generator
 from unittest.mock import MagicMock
 
+# Load fixtures from other files
+pytest_plugins = ["tests.fixtures.serial_fixtures"]
+
 # Project root directory
 PROJECT_ROOT = Path(__file__).parent.parent
+
+# Add src to sys.path if not present
+if str(PROJECT_ROOT / "src") not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT / "src"))
 
 
 @pytest.fixture(scope="session")

@@ -84,7 +84,7 @@ def mock_serial_class(mock_serial_port: MagicMock) -> Generator[Mock, None, None
 
 @pytest.fixture
 def serial_data_stream() -> Generator[list[bytes], None, None]:
-   """Provide a simulated stream of serial data.
+    """Provide a simulated stream of serial data.
     
     Returns a list of byte strings that can be used to simulate
     realistic serial communication patterns.

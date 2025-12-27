@@ -1,0 +1,214 @@
+Timestamp: 2025-12-27T04:33:44.151401
+Error launching SerialSentinelApp: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 168, in __init__
+    "selected_baud_rate_var": self.selected_baud_rate
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 2429, in __getattr__
+    return getattr(self.tk, attr)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+
+
+Timestamp: 2025-12-27T04:33:50.607305
+Error launching SerialSentinelApp: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 168, in __init__
+    "selected_baud_rate_var": self.selected_baud_rate
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 2429, in __getattr__
+    return getattr(self.tk, attr)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+
+
+Timestamp: 2025-12-27T04:35:29.651271
+Error launching SerialSentinelApp: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 168, in __init__
+    "selected_baud_rate_var": self.selected_baud_rate
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 2429, in __getattr__
+    return getattr(self.tk, attr)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+
+
+Timestamp: 2025-12-27T04:35:51.099838
+Error launching SerialSentinelApp: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 168, in __init__
+    "selected_baud_rate_var": self.selected_baud_rate
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 2429, in __getattr__
+    return getattr(self.tk, attr)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+
+
+Timestamp: 2025-12-27T04:35:55.377638
+Error launching SerialSentinelApp: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 168, in __init__
+    "selected_baud_rate_var": self.selected_baud_rate
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 2429, in __getattr__
+    return getattr(self.tk, attr)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+
+
+Timestamp: 2025-12-27T04:36:34.717086
+Error launching SerialSentinelApp: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 168, in __init__
+    "selected_baud_rate_var": self.selected_baud_rate
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 2429, in __getattr__
+    return getattr(self.tk, attr)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+
+
+Timestamp: 2025-12-27T04:36:40.141209
+Error launching SerialSentinelApp: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 168, in __init__
+    "selected_baud_rate_var": self.selected_baud_rate
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 2429, in __getattr__
+    return getattr(self.tk, attr)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_tkinter.tkapp' object has no attribute 'selected_baud_rate'
+
+
+Timestamp: 2025-12-27T04:37:22.537474
+Error launching SerialSentinelApp: '_tkinter.tkapp' object has no attribute 'font_bold'
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 227, in __init__
+    "font_bold_var": self.font_bold,
+                     ^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 2429, in __getattr__
+    return getattr(self.tk, attr)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_tkinter.tkapp' object has no attribute 'font_bold'
+
+
+Timestamp: 2025-12-27T04:37:48.618679
+Error launching SerialSentinelApp: '_tkinter.tkapp' object has no attribute 'ui_manager'
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 287, in __init__
+    font=self._get_current_font(),
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 360, in _get_current_font
+    return self.ui_manager.get_current_font()
+           ^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 2429, in __getattr__
+    return getattr(self.tk, attr)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_tkinter.tkapp' object has no attribute 'ui_manager'
+
+
+Timestamp: 2025-12-27T04:38:21.540135
+Error launching SerialSentinelApp: name 'TEXT_UPDATE_BATCH_SIZE' is not defined
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 346, in __init__
+    self.refresh_ports()
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 435, in refresh_ports
+    port_list: List[str] = self.serial_manager.refresh_ports()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\core\serial_manager.py", line 113, in refresh_ports
+    self._log("Scanning for ports...\n")
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 684, in log_message
+    if len(self.text_buffer) >= TEXT_UPDATE_BATCH_SIZE or (
+                                ^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'TEXT_UPDATE_BATCH_SIZE' is not defined
+
+
+Timestamp: 2025-12-27T04:39:50.956796
+Error launching SerialSentinelApp: name 'TEXT_UPDATE_BATCH_SIZE' is not defined
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 346, in __init__
+    self.refresh_ports()
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 435, in refresh_ports
+    port_list: List[str] = self.serial_manager.refresh_ports()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\core\serial_manager.py", line 113, in refresh_ports
+    self._log("Scanning for ports...\n")
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 684, in log_message
+    if len(self.text_buffer) >= TEXT_UPDATE_BATCH_SIZE or (
+                                ^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'TEXT_UPDATE_BATCH_SIZE' is not defined
+
+
+Timestamp: 2025-12-27T04:40:18.651823
+Error launching SerialSentinelApp: name 'TEXT_UPDATE_BATCH_SIZE' is not defined
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 346, in __init__
+    self.refresh_ports()
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 435, in refresh_ports
+    port_list: List[str] = self.serial_manager.refresh_ports()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\core\serial_manager.py", line 113, in refresh_ports
+    self._log("Scanning for ports...\n")
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 684, in log_message
+    if len(self.text_buffer) >= TEXT_UPDATE_BATCH_SIZE or (
+                                ^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'TEXT_UPDATE_BATCH_SIZE' is not defined
+
+
+Timestamp: 2025-12-27T04:40:29.564766
+Error launching SerialSentinelApp: name 'TEXT_UPDATE_BATCH_SIZE' is not defined
+Traceback (most recent call last):
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\main.py", line 31, in main_gui
+    app = SerialSentinelApp()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 346, in __init__
+    self.refresh_ports()
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 435, in refresh_ports
+    port_list: List[str] = self.serial_manager.refresh_ports()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\core\serial_manager.py", line 113, in refresh_ports
+    self._log("Scanning for ports...\n")
+  File "C:\Users\SKTech\Desktop\project_files\projects\DONE\Crazy tools\SerialSentinel_mcp\src\serial_sentinel_gui\app.py", line 684, in log_message
+    if len(self.text_buffer) >= TEXT_UPDATE_BATCH_SIZE or (
+                                ^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'TEXT_UPDATE_BATCH_SIZE' is not defined
+
+
