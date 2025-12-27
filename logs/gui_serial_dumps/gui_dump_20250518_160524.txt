@@ -1,0 +1,8 @@
+Status - Enc: 207547 Step: 9718 RPM: 0
+Status - Enc: 207547 Step: 9718 RPM: 0
+Status - Enc: 207547 Step: 9718 RPM: 0
+Status - Enc: 207547 Step: 9718 RPM: 0
+Status - Enc: 207547 Step: 9718 RPM: 0
+Status - Enc: 207547 Step: 9718 RPM: 0
+Status - Enc: 207547 Step: 9718 RPM: 0
+Pausing serial reading.--- Copy Mode Active: Serial Reading Paused ---

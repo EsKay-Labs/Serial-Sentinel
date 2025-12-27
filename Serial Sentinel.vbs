@@ -17,7 +17,7 @@ If fso.FileExists(pythonExe) Then
     WShell.CurrentDirectory = installDir
     
     ' Run the Python module without showing console
-    WShell.Run """" & pythonExe & """ -m SerialSentinel_GUI.main""", 0, False
+    WShell.Run """" & pythonExe & """ -m src.serial_sentinel_gui.main""", 0, False
 Else
     MsgBox "Error: Python virtual environment not found. Please reinstall.", vbCritical, "Serial Sentinel"
 End If

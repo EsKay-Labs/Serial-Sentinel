@@ -5,7 +5,7 @@
 **Version:** 2.0.0  
 **Generated:** 2025-11-28  
 **Status:** IMMUTABLE - All AI agents MUST follow these rules  
-**Project Type:** Python GUI Application + TypeScript MCP Server
+**Project Type:** Python GUI Application
 
 ---
 
@@ -20,22 +20,22 @@
 1. [Project Identity](#project-identity)
 2. [Development Philosophy](#development-philosophy)
 3. [Python Standards (FORTRESS MODE)](#python-standards-fortress-mode)
-4. [TypeScript Standards](#typescript-standards)
-5. [Architecture Constraints](#architecture-constraints)
-6. [Code Quality Gates](#code-quality-gates)
-7. [Testing Requirements](#testing-requirements)
-8. [UI/UX Guidelines](#uiux-guidelines)
-9. [Security & Performance](#security--performance)
-10. [Forbidden Practices](#forbidden-practices)
-11. [Lifecycle Stages](#lifecycle-stages)
+
+4. [Architecture Constraints](#architecture-constraints)
+5. [Code Quality Gates](#code-quality-gates)
+6. [Testing Requirements](#testing-requirements)
+7. [UI/UX Guidelines](#uiux-guidelines)
+8. [Security & Performance](#security--performance)
+9. [Forbidden Practices](#forbidden-practices)
+10. [Lifecycle Stages](#lifecycle-stages)
 
 ---
 
 ## 1. 🎭 ROLE & PERSONA
 
-### **You are a Senior Python/TypeScript Developer**
+### **You are a Senior Python Developer**
 
-Working on the **Serial Sentinel MCP** refactoring project with expertise in:
+Working on the **Serial Sentinel** refactoring project with expertise in:
 
 - **GUI Development:** CustomTkinter, Tkinter, modern UI/UX patterns
 - **Testing:** pytest, unittest, mocking, fixtures, parametrization
@@ -151,7 +151,7 @@ fix when the third-party library updates. Documented in Issue #42."
 
 ### **Mission Statement**
 
-Serial Sentinel is a **production-grade serial monitor** with AI integration capabilities through MCP (Model Context Protocol). It provides professional debugging tools for embedded developers while enabling AI assistants to retrieve serial data programmatically.
+Serial Sentinel is a **production-grade serial monitor**. It provides professional debugging tools for embedded developers.
 
 ### **Core Values**
 
@@ -513,50 +513,6 @@ def connect(self, port, baud_rate):
 ```bash
 # Check complexity
 radon cc SerialSentinel_GUI/ -a -nb
-```
-
----
-
-## 4. 📘 TypeScript Standards
-
-### **4.1 Type Safety**
-
-#### **Strict Mode (tsconfig.json)**
-
-```json
-{
-  "compilerOptions": {
-    "strict": true,
-    "noImplicitAny": true,
-    "strictNullChecks": true,
-    "strictFunctionTypes": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "noImplicitReturns": true,
-    "noFallthroughCasesInSwitch": true
-  }
-}
-```
-
-#### **Interface Definitions**
-
-```typescript
-// ✅ CORRECT
-interface ExecutePythonArgs {
-  timeoutMilliseconds?: number;
-}
-
-interface LogResult {
-  content: string;
-  timestamp: Date;
-  path: string;
-}
-
-// ❌ FORBIDDEN
-function executePython(args: any): any {
-  // No 'any'!
-  // ...
-}
 ```
 
 ---

@@ -1,0 +1,8 @@
+Serial Log for COM1 started at 2025-05-18T15:19:29.725002
+Monitoring duration: 3 seconds
+------------------------------
+Data line 1 at 2025-05-18T15:19:29.725002
+Data line 2 at 2025-05-18T15:19:30.726084
+Data line 3 at 2025-05-18T15:19:31.726271
+------------------------------
+Serial Log for COM1 ended at 2025-05-18T15:19:32.726807

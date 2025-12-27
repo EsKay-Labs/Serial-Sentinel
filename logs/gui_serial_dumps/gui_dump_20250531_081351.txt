@@ -1,0 +1,781 @@
+Display communication initialized (Lumen funcs from main.cpp)
+MC::setConfig called.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.000000
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.097656
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.097656
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.097656
+SyncTimer::setConfig - Config had significant change: 0
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.097656
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.097656
+SyncTimer::setConfig - Config had significant change: 0
+TurningMode::begin - Initializing _feedRateManager metric: METRIC
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.1000
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.1000
+MC::setConfig called.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.097656
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.019531
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::clearAbsoluteTargetStop - Cleared and disabled.
+TurningMode: Auto-stop runtime settings reset.
+ThreadingMode: Thread data set - Pitch: 0.00 mm, Starts: 1
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 0.00
+ThreadingMode initialized.
+Display CMD (Lumen - 'page 0' - needs full Lumen implementation)
+Switched to screen: 0
+Display CMD (Lumen - 't1.txt="Ready"' - needs full Lumen implementation)
+SetupPageHandler initialized.
+TurningPageHandler initialized.
+TurningPageHandler: TurningMode instance received.
+ThreadingPageHandler: Static Initialized.
+ThreadingPageHandler: Sent pitch to HMI: 1.25 mm
+ThreadingPageHandler: Finalizing pitch load. Category: 'Metric Threads (All)', System Metric: Yes. Attempted Default Idx: 9, Final Pitch Idx: 9 -> Pitch: 'M8 x 1.25'
+Display CMD (Lumen - 'page 1' - needs full Lumen implementation)
+Switched to screen: 1
+Initial HMI screen explicitly set to page ID: 1
+MainLoop: Sent main page feed rate display.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.019531
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.019531
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+STM32 Setup complete. Waiting 5s for HMI to stabilize before sending initial data...
+Resending data for initial page: 1
+MainLoop: Sent main page feed rate display.
+Proactively sending initial data for Setup Page...
+*** SetupPageHandler::onEnterPage() CALLED! ***
+SetupPageHandler: onEnterPage - Sending initial HMI values.
+onEnterPage: Sending Z Max Jog Speed (to HMI addr 174): ' 200.00 mm/min'
+onEnterPage: Sending Z Jog Accel (to HMI addr 177): '   5.0 mm/s2'
+onEnterPage: Sending Z Backlash Comp (to HMI addr 179): '0.00 mm'
+Proactively sending initial data for Turning Page...
+TurningPageHandler: onEnterPage called.
+TurningMode::activate() called.
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.1000
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.1000
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.019531
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.019531
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.019531
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.019531
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TurningMode: Activated. MotionControl mode set to TURNING and configured.
+TPH: onEnterPage - Called turningModeInstance->activate().
+MC::clearAbsoluteTargetStop - Cleared and disabled.
+TurningMode: Auto-stop runtime settings reset.
+TPH: Sent initial Auto-Stop Enable state (145) -> 0
+TPH: Sent initial Auto-Stop Target (197) -> --- mm
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.10 mm/rev
+TPH: Sent Feed Desc disp (134) -> Light Turning
+TPH: Sent initial Motor Enable state (149) -> 1
+Proactively sending initial data for Jog Page...
+Initial page is Turning/Jog. Specific Page data sent proactively.
+Initial HMI data sent. Entering main loop.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 2
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.1100
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.1100
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.019531
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.021484
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.021484
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.021484
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.11 mm/rev
+TPH: Sent Feed Desc disp (134) -> Light Turning
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 2
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.1200
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.1200
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.021484
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.023437
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.023437
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.023437
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.12 mm/rev
+TPH: Sent Feed Desc disp (134) -> Light Turning
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.1100
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.1100
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.023437
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.021484
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.021484
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.021484
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.11 mm/rev
+TPH: Sent Feed Desc disp (134) -> Light Turning
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.1000
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.1000
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.021484
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.019531
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.019531
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.019531
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.10 mm/rev
+TPH: Sent Feed Desc disp (134) -> Light Turning
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.0900
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.0900
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.019531
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.017578
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.017578
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.017578
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.09 mm/rev
+TPH: Sent Feed Desc disp (134) -> Fine Finishing
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.0800
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.0800
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.017578
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.015625
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.015625
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.015625
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.08 mm/rev
+TPH: Sent Feed Desc disp (134) -> Fine Finishing
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.0700
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.0700
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.015625
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.013672
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.013672
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.013672
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.07 mm/rev
+TPH: Sent Feed Desc disp (134) -> Fine Finishing
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.0600
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.0600
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.013672
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.011719
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.011719
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.011719
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.06 mm/rev
+TPH: Sent Feed Desc disp (134) -> Fine Finishing
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.0500
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.0500
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.011719
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.009766
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.009766
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.009766
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.05 mm/rev
+TPH: Sent Feed Desc disp (134) -> Fine Finishing
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.0400
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.0400
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.009766
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.007812
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.007812
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.007812
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.04 mm/rev
+TPH: Sent Feed Desc disp (134) -> Superfine Finishing
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.0300
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.0300
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.007812
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.005859
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.005859
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.005859
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.03 mm/rev
+TPH: Sent Feed Desc disp (134) -> Superfine Finishing
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.0200
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.0200
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.005859
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.003906
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.003906
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.003906
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.02 mm/rev
+TPH: Sent Feed Desc disp (134) -> Superfine Finishing
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: T
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 1
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.4000
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.4000
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.003906
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.078125
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.078125
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.078125
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: TOWARDS_CHUCK (steps decreasing)
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.40 mm/rev
+TPH: Sent Feed Desc disp (134) -> Roughing
+MainLoop: Packet RX - Addr: 133, Type: 0, BoolVal: F
+TurningPageHandler: RX Addr 133 -> Prev/Next Feed (133) value: 0
+-> Prev/Next button released.
+MainLoop: Packet RX - Addr: 136, Type: 0, BoolVal: T
+MainLoop: Received Page Change Addr 136. HMI sent newPage ID: 2
+MainLoop: Current internal page ID before change: 1
+MainLoop: newPage ID is different from currentPage ID. Processing page change.
+TurningPageHandler: onExitPage called.
+TurningMode::deactivate() called.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.078125
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.078125
+SyncTimer::setConfig - Config had significant change: 0
+TurningMode: Deactivated. MotionControl stopped and mode set to IDLE.
+TPH: onExitPage - Called turningModeInstance->deactivate().
+MainLoop: Called TurningPageHandler::onExitPage().
+MainLoop: Internal currentPage variable successfully updated to: 2
+ThreadingMode: Activating...
+ThreadingMode: Thread data set - Pitch: 1.25 mm, Starts: 1
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 1.25
+ThreadingMode: Starting...
+ThreadingMode::start() - About to configure with Pitch: 1.25 mm, Starts: 1
+MC::setConfig called.
+SyncTimer::setConfig - Old _config.steps_per_tick: -0.078125
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.244141
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+ThreadingMode: MotionControl configured with effective pitch (mm): 1.25
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.244141
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.244141
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.244141
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.244141
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingPageHandler: Sent category to HMI: Metric Threads (All)
+ThreadingPageHandler: Sent pitch to HMI: 1.25 mm
+ThreadingPageHandler: Finalizing pitch load. Category: 'Metric Threads (All)', System Metric: Yes. Attempted Default Idx: 9, Final Pitch Idx: 9 -> Pitch: 'M8 x 1.25'
+ThreadingPageHandler: Entered Page. Current category: Metric Threads (All)
+Entered Threading Page. Called ThreadingPageHandler::onEnterPage().
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: T
+selectPreviousPitch: Before: _currentCategoryIndex=0, _currentPitchIndex=9, list_size=22
+ThreadingMode: Thread data set - Pitch: 1.00 mm, Starts: 1
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.244141
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.195312
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.195312
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.195312
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 1.00
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 1.00
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.195312
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.195312
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.195312
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.195312
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 1.00
+ThreadingPageHandler: Sent pitch to HMI: 1.00 mm
+ThreadingPageHandler: Pitch changed to index: 8
+ThreadingPageHandler: Previous Pitch button pressed.
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: F
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: T
+selectPreviousPitch: Before: _currentCategoryIndex=0, _currentPitchIndex=8, list_size=22
+ThreadingMode: Thread data set - Pitch: 0.80 mm, Starts: 1
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.195312
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.156250
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.156250
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.156250
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.80
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 0.80
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.156250
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.156250
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.156250
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.156250
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.80
+ThreadingPageHandler: Sent pitch to HMI: 0.80 mm
+ThreadingPageHandler: Pitch changed to index: 7
+ThreadingPageHandler: Previous Pitch button pressed.
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: F
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: T
+selectPreviousPitch: Before: _currentCategoryIndex=0, _currentPitchIndex=7, list_size=22
+ThreadingMode: Thread data set - Pitch: 0.70 mm, Starts: 1
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.156250
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.136719
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.136719
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.136719
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.70
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 0.70
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.136719
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.136719
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.136719
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.136719
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.70
+ThreadingPageHandler: Sent pitch to HMI: 0.70 mm
+ThreadingPageHandler: Pitch changed to index: 6
+ThreadingPageHandler: Previous Pitch button pressed.
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: F
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: T
+selectPreviousPitch: Before: _currentCategoryIndex=0, _currentPitchIndex=6, list_size=22
+ThreadingMode: Thread data set - Pitch: 0.50 mm, Starts: 1
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.136719
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.097656
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.097656
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.097656
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.50
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 0.50
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.097656
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.097656
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.097656
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.097656
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.50
+ThreadingPageHandler: Sent pitch to HMI: 0.50 mm
+ThreadingPageHandler: Pitch changed to index: 5
+ThreadingPageHandler: Previous Pitch button pressed.
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: F
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: T
+selectPreviousPitch: Before: _currentCategoryIndex=0, _currentPitchIndex=5, list_size=22
+ThreadingMode: Thread data set - Pitch: 0.45 mm, Starts: 1
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.097656
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.087891
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.087891
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.087891
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.45
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 0.45
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.087891
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.087891
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.087891
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.087891
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.45
+ThreadingPageHandler: Sent pitch to HMI: 0.45 mm
+ThreadingPageHandler: Pitch changed to index: 4
+ThreadingPageHandler: Previous Pitch button pressed.
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: F
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: T
+selectPreviousPitch: Before: _currentCategoryIndex=0, _currentPitchIndex=4, list_size=22
+ThreadingMode: Thread data set - Pitch: 0.40 mm, Starts: 1
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.087891
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.078125
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.078125
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.078125
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.40
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 0.40
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.078125
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.078125
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.078125
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.078125
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.40
+ThreadingPageHandler: Sent pitch to HMI: 0.40 mm
+ThreadingPageHandler: Pitch changed to index: 3
+ThreadingPageHandler: Previous Pitch button pressed.
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: F
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: T
+selectPreviousPitch: Before: _currentCategoryIndex=0, _currentPitchIndex=3, list_size=22
+ThreadingMode: Thread data set - Pitch: 0.35 mm, Starts: 1
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.078125
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.068359
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.068359
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.068359
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.35
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 0.35
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.068359
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.068359
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.068359
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.068359
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.35
+ThreadingPageHandler: Sent pitch to HMI: 0.35 mm
+ThreadingPageHandler: Pitch changed to index: 2
+ThreadingPageHandler: Previous Pitch button pressed.
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: F
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: T
+selectPreviousPitch: Before: _currentCategoryIndex=0, _currentPitchIndex=2, list_size=22
+ThreadingMode: Thread data set - Pitch: 0.25 mm, Starts: 1
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.068359
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.048828
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.048828
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.048828
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.25
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 0.25
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.048828
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.048828
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.048828
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.048828
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.25
+ThreadingPageHandler: Sent pitch to HMI: 0.25 mm
+ThreadingPageHandler: Pitch changed to index: 1
+ThreadingPageHandler: Previous Pitch button pressed.
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: F
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: T
+selectPreviousPitch: Before: _currentCategoryIndex=0, _currentPitchIndex=1, list_size=22
+ThreadingMode: Thread data set - Pitch: 0.25 mm, Starts: 1
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.048828
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.048828
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.048828
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.048828
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.25
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 0.25
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.048828
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.048828
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.048828
+SyncTimer::setConfig - New new_config.steps_per_tick: 0.048828
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 0.25
+ThreadingPageHandler: Sent pitch to HMI: 0.25 mm
+ThreadingPageHandler: Pitch changed to index: 0
+ThreadingPageHandler: Previous Pitch button pressed.
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: F
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: T
+selectPreviousPitch: Before: _currentCategoryIndex=0, _currentPitchIndex=0, list_size=22
+ThreadingMode: Thread data set - Pitch: 6.00 mm, Starts: 1
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 0.048828
+SyncTimer::setConfig - New new_config.steps_per_tick: 1.171875
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 1.171875
+SyncTimer::setConfig - New new_config.steps_per_tick: 1.171875
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 6.00
+ThreadingMode: Updated pitch from HMI. New effective pitch (mm): 6.00
+MC::setConfig called.
+MC::setConfig - ELS was running, stopping motion before reconfig.
+SyncTimer::setConfig - Old _config.steps_per_tick: 1.171875
+SyncTimer::setConfig - New new_config.steps_per_tick: 1.171875
+SyncTimer::setConfig - Config had significant change: 0
+MC::setConfig - ELS was running, restarting motion with new config.
+MC::startMotion - Proceeding to start ELS motion.
+SyncTimer::setConfig - Old _config.steps_per_tick: 1.171875
+SyncTimer::setConfig - New new_config.steps_per_tick: 1.171875
+SyncTimer::setConfig - Config had significant change: 0
+MC::startMotion - Effective _currentFeedDirection set to: AWAY_FROM_CHUCK (steps increasing)
+ThreadingMode: MotionControl configured with effective pitch (mm): 6.00
+ThreadingPageHandler: Sent pitch to HMI: 6.00 mm
+ThreadingPageHandler: Pitch changed to index: 21
+ThreadingPageHandler: Previous Pitch button pressed.
+MainLoop: Packet RX - Addr: 205, Type: 0, BoolVal: F
+MainLoop: Packet RX - Addr: 136, Type: 0, BoolVal: T
+MainLoop: Received Page Change Addr 136. HMI sent newPage ID: 1
+MainLoop: Current internal page ID before change: 2
+MainLoop: newPage ID is different from currentPage ID. Processing page change.
+ThreadingMode: Deactivating...
+ThreadingMode: Stopping...
+ThreadingPageHandler: Exited Page.
+MainLoop: Called ThreadingPageHandler::onExitPage().
+MainLoop: Internal currentPage variable successfully updated to: 1
+TurningPageHandler: onEnterPage called.
+TurningMode::activate() called.
+SyncTimer::setConfig - Old _config.steps_per_tick: 1.171875
+SyncTimer::setConfig - New new_config.steps_per_tick: 1.171875
+SyncTimer::setConfig - Config had significant change: 0
+TurningMode::configureFeedRate - baseFeedValue from FeedRateManager: 0.4000
+TurningMode::configureFeedRate - _feedDirectionTowardsChuck: 1
+TurningMode::configureFeedRate - final config.thread_pitch: -0.4000
+MC::setConfig called.
+SyncTimer::setConfig - Old _config.steps_per_tick: 1.171875
+SyncTimer::setConfig - New new_config.steps_per_tick: -0.078125
+SyncTimer::setConfig - Config had significant change: 1
+SyncTimer::setConfig - Config changed (timer was not enabled), pre-resetting accumulator.
+TurningMode: Activated. MotionControl mode set to TURNING and configured.
+TPH: onEnterPage - Called turningModeInstance->activate().
+MC::clearAbsoluteTargetStop - Cleared and disabled.
+TurningMode: Auto-stop runtime settings reset.
+TPH: Sent initial Auto-Stop Enable state (145) -> 0
+TPH: Sent initial Auto-Stop Target (197) -> --- mm
+TPH: Sent MM/Inch disp (191) -> MM
+TPH: Sent Feed Value disp (132) -> 0.40 mm/rev
+TPH: Sent Feed Desc disp (134) -> Roughing
+TPH: Sent initial Motor Enable state (149) -> 1
+Entered Turning Page. Called TurningPageHandler::onEnterPage().
